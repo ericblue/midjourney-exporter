@@ -1,0 +1,54 @@
+# Images and image directories
+images/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.avif
+
+# Personal data exports (exclude except in examples/)
+data.json
+1.json
+2.json
+!schema.json
+
+# Output files from mj_matcher (exclude except in examples/)
+images_with_prompts.csv
+images_with_prompts.json
+
+# Don't ignore files in examples/ directory
+!examples/
+!examples/*.json
+!examples/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Logs
+*.log
+
